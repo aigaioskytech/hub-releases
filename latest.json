@@ -1,7 +1,7 @@
 {
-  "version": "0.1.8",
-  "date": "2026-12-08",
-  "url": "https://github.com/aigaioskytech/hub-releases/releases/tag/v0.1.8",
-  "exe": "https://github.com/aigaioskytech/hub-releases/releases/download/v0.1.8/AigaioSkytechHub_Setup_0.1.8_x64.exe",
-  "notes": "The Hub checks for updates when it opens. Map Creator 2.5.11 beta 7: volume report colours shown again."
+  "version": "0.1.9",
+  "date": "2026-12-09",
+  "url": "https://github.com/aigaioskytech/hub-releases/releases/tag/v0.1.9",
+  "exe": "https://github.com/aigaioskytech/hub-releases/releases/download/v0.1.9/AigaioSkytechHub_Setup_0.1.9_x64.exe",
+  "notes": "Map Creator 2.5.11 beta 8: cross-sections with your own guide line, interval and positions (PDF, true-scale DXF with plan view, Excel), empty project, surface fixes."
 }
